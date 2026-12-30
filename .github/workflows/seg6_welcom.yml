@@ -1,0 +1,19 @@
+name: seg6_welcom_wf
+
+on:
+  workflow_dispatch:
+
+jobs:
+  job01:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Welcome steps
+        run: echo "Welcome to the very first workflow"
+
+  job02:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Workflow Details
+        run: |
+          echo "This is my first GitHub Actions workflow"
+          echo "Learning DevOps with GitHub Actions"
