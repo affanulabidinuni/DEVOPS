@@ -1,0 +1,6 @@
+name: seg6_welcom_wf
+on: 
+   workflow_dispatch:
+jobs:
+  job01:
+    runs-on: ubuntu-latest
