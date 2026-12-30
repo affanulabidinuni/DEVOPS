@@ -4,3 +4,11 @@ on:
 jobs:
   job01:
     runs-on: ubuntu-latest
+    steps:
+      -name:welcome: Welcome steps
+       run: echo "Welcome to the very first workflow"
+  job02:
+    runs-on: ubuntu-latest
+    steps:
+      -name: Workflow Details
+       run:
